@@ -1,5 +1,11 @@
-## Hi there 👋
+<!-- README.md -->
 
+<h1 align="center">Abhinav Chittora</h1>
+<h3 align="center">AWS Solution Architect ⚙️ System Engineer ⚡ Technology Enthusiast</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&center=true&vCenter=true&width=435&height=60&lines=Architect+%7C+Engineer+%7C+Tech+Enthusiast;AWS+%7C+VMware+%7C+Linux;DevOps+%7C+Platform+Engineer+%7C+SRE"/>
+</p>
 <!--
 **abhinav-chittora/abhinav-chittora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
